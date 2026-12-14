@@ -7,6 +7,7 @@
   Before releasing publicly, reserve your own protocol ID and name here:
     https://wiki.esoui.com/LibGroupBroadcast_IDs
   and put them in PROTOCOL_ID / PROTOCOL_NAME below. The value below is a placeholder for testing.
+  
 ]]
 
 local TS = TamrielSplits

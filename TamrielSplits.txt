@@ -1,5 +1,5 @@
 ## Title: Tamriel Splits
-## Description: Autosplitter with optional manual splits for any sort of content in the game.
+## Description: Customizable autosplitter with optional manual splits for any sort of content in the game.
 ## Author: Sazane
 ## Version: 2.30.5
 ## AddOnVersion: 50005

@@ -11,6 +11,7 @@
 
   While the group is hidden, group member nameplates and health bars can be hidden, always shown,
   or left as your own settings; your own settings are put back afterwards.
+  
 ]]
 
 local TS = TamrielSplits

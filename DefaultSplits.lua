@@ -13,6 +13,7 @@
     TamrielSplits.DefaultSplitCodes = {
         "TS1~Fungal Grotto I~dungeon~v~War Chief Ozozai^boss^~Kra'gh the Dreugh King^boss^",
         "TS1~Dreadsail Reef~trial~v~Lylanar & Turlassil^boss^Lylanar, Turlassil~Reef Guardian^boss^~...",
+        
     }
 ]]
 
