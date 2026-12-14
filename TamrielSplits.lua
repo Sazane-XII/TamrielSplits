@@ -20,7 +20,7 @@ TamrielSplits = TamrielSplits or {}
 local TS = TamrielSplits
 
 TS.name    = "TamrielSplits"
-TS.version = "2.30.4"
+TS.version = "2.30.5"
 
 local EM = EVENT_MANAGER
 local MAX_BOSS_UNITS   = MAX_BOSSES or 12
@@ -79,6 +79,7 @@ TS.DEV_ACCOUNTS = { ["@Sazane"] = true }
 -- otherwise an in-game mail too.
 ----------------------------------------------------------------------
 TS.AUTHOR_ACCOUNT = "@Sazane"     -- your @name: in-game mail goes here (case sensitive)
+TS.GITHUB_URL     = "https://github.com/Sazane-XII"
 TS.FEEDBACK_URL   = nil           -- e.g. your ESOUI page, "https://www.esoui.com/downloads/info0000-TamrielSplits.html"
 
 local function ComposeMail(to, subject)
@@ -102,6 +103,7 @@ local function OpenLinkOrMail(url, subject)
     end
 end
 
+function TS.OpenGitHub() if RequestOpenUnsafeURL then RequestOpenUnsafeURL(TS.GITHUB_URL) end end   -- the game asks before opening the browser
 function TS.OpenFeedback() OpenLinkOrMail(TS.FEEDBACK_URL, "Tamriel Splits feedback") end
 function TS.OpenDonate() OpenLinkOrMail(nil, "Tamriel Splits donation (gold)") end   -- in-game gold only
 

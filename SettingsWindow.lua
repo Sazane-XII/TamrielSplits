@@ -1692,12 +1692,13 @@ function TS.SettingsWindow_Create()
         pg.tab = tab
     end
 
-    -- Feedback / Donate, just above the hint
+    -- GitHub / Feedback / Donate, just above the hint
     local links = Ctl(side, CT_CONTROL)
     links:SetAnchor(BOTTOMLEFT, side, BOTTOMLEFT, 12, -92)
-    links:SetDimensions(SIDE_W - 24, 76)
-    Button(links, 0, 0, SIDE_W - 24, "Feedback", function() TS.OpenFeedback() end, { keep = true })
-    Button(links, 0, 40, SIDE_W - 24, "Donate", function() TS.OpenDonate() end, { primary = true, keep = true })
+    links:SetDimensions(SIDE_W - 24, 116)
+    Button(links, 0, 0, SIDE_W - 24, "GitHub", function() TS.OpenGitHub() end, { keep = true })
+    Button(links, 0, 40, SIDE_W - 24, "Feedback", function() TS.OpenFeedback() end, { keep = true })
+    Button(links, 0, 80, SIDE_W - 24, "Donate", function() TS.OpenDonate() end, { primary = true, keep = true })
 
     local hint = Text(side, F.small, C.faint)
     S.hint = hint
