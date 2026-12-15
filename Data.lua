@@ -5,7 +5,6 @@
   "@trial" marks the official trial completion as the final split.
   Zones not listed here learn their splits from your first run.
   Source: UESP wiki boss lists (dungeons) + trial achievements.
-  
 ]]
 
 TamrielSplits = TamrielSplits or {}

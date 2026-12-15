@@ -5,7 +5,6 @@
 
   Small widget kit at the top (toggle, slider, segmented, select, edit box, button, list),
   then the four pages: Appearance, Timing, Splits, Records.
-    
 ]]
 
 local TS = TamrielSplits

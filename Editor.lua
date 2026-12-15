@@ -7,7 +7,6 @@
    * Add a row: the new row and the one after it start with no best segment.
    * Move a row: per-split PB times and bests around it are cleared (the old ones no longer fit).
   Your overall PB time is always kept. The "Trial complete" row stays last.
-  
 ]]
 
 local TS = TamrielSplits

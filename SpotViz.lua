@@ -3,7 +3,6 @@
   The line is made from small flat squares ("dots") on the ground plus a post at each end,
   so no rotation maths or special textures are needed. Positions are refreshed a few
   times a second because the game's 3D render origin moves as you travel.
-  
 ]]
 
 local TS = TamrielSplits

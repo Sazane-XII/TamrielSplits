@@ -4,10 +4,7 @@
   shares how long they've been in the current instance; everyone adopts the EARLIEST entry,
   so the instance clock shows the time since the first person ported in.
 
-  Before releasing publicly, reserve your own protocol ID and name here:
-    https://wiki.esoui.com/LibGroupBroadcast_IDs
-  and put them in PROTOCOL_ID / PROTOCOL_NAME below. The value below is a placeholder for testing.
-  
+  Protocol ID 510 is reserved for Tamriel Splits on https://wiki.esoui.com/LibGroupBroadcast_IDs
 ]]
 
 local TS = TamrielSplits
@@ -17,8 +14,9 @@ local EM = EVENT_MANAGER
 -- versions then simply ignore each other's messages, instead of LibGroupBroadcast failing with
 -- "Attempt to read past end of buffer" while decoding a message with a different layout.
 --   v1 (450, "TamrielSplitsInstanceTime")  zone, elapsed
---   v2 (452, "TamrielSplitsInstanceTime2") zone, elapsed, gen
-local PROTOCOL_ID   = 452                          -- PLACEHOLDER: replace with your reserved ID
+--   v2 (452, "TamrielSplitsInstanceTime2") zone, elapsed, gen   (testing IDs, not reserved)
+--   510 = official reserved ID, same fields as v2
+local PROTOCOL_ID   = 510                          -- reserved for Tamriel Splits
 local PROTOCOL_NAME = "TamrielSplitsInstanceTime2"
 local BROADCAST_EVERY_MS = 30000
 

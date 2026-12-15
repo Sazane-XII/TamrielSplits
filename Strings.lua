@@ -7,4 +7,3 @@ ZO_CreateStringId("SI_BINDING_NAME_TAMRIELSPLITS_SHARE",  "Share last run in gro
 ZO_CreateStringId("SI_BINDING_NAME_TAMRIELSPLITS_SETTINGS", "Open settings")
 ZO_CreateStringId("SI_BINDING_NAME_TAMRIELSPLITS_COLLAPSE", "Collapse / expand timer")
 ZO_CreateStringId("SI_BINDING_NAME_TAMRIELSPLITS_HIDEGROUP", "Hide / show group members")
--- keybindings duh

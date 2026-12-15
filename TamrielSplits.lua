@@ -14,14 +14,13 @@
      you killed before leaving the instance.
    * The run in progress is saved after every split, so /reloadui or a
      disconnect doesn't lose it.
-     
 ]]
 
 TamrielSplits = TamrielSplits or {}
 local TS = TamrielSplits
 
 TS.name    = "TamrielSplits"
-TS.version = "2.30.5"
+TS.version = "2.30.6"
 
 local EM = EVENT_MANAGER
 local MAX_BOSS_UNITS   = MAX_BOSSES or 12

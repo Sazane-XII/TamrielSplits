@@ -1,7 +1,6 @@
 --[[
   Tamriel Splits — entry in Settings > Addons (only if LibAddonMenu is installed).
   All real settings live in the custom settings window (SettingsWindow.lua).
-  
 ]]
 
 local TS = TamrielSplits

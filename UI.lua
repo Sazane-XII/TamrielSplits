@@ -5,7 +5,6 @@
     split rows (status stripe | boss | +/- vs PB | split time)
     big timer with current segment time
     2x2 stats grid
-    
 ]]
 
 local TS = TamrielSplits
