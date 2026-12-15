@@ -20,7 +20,7 @@ TamrielSplits = TamrielSplits or {}
 local TS = TamrielSplits
 
 TS.name    = "TamrielSplits"
-TS.version = "2.30.6"
+TS.version = "2.30.7"
 
 local EM = EVENT_MANAGER
 local MAX_BOSS_UNITS   = MAX_BOSSES or 12
